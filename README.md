@@ -48,6 +48,18 @@ Hi 👋, I'm Armanpreet Singh<br><br>🎓 2rd Year B.Tech Student<br>💻 Full-S
   src="https://streak-stats.demolab.com?user=armanpreet-singh&theme=radical&hide_border=false&background=transparent"
   height="170"
 />
+<a href="https://github.com/armanpreet-singh/windows-performance-toolkit">
+  <picture>
+    <source
+      srcset="https://github-stats-extended.vercel.app/api/pin/?username=armanpreet-singh&repo=windows-performance-toolkit&theme=dark_github_repocard"
+      media="(prefers-color-scheme: dark)"
+    />
+    <img
+      src="https://github-stats-extended.vercel.app/api/pin/?username=armanpreet-singh&repo=windows-performance-toolkit&theme=light_github_repocard"
+      alt="Windows Performance Toolkit"
+    />
+  </picture>
+</a>
 <!-- <img
   src="https://github-readme-stats.shion.dev/api/top-langs/?username=armanpreet-singh&theme=radical&bg_color=00000000&hide_border=false&layout=compact"
   width="36.5%"
